@@ -2,80 +2,81 @@ FilletItemTooltip: Можно разделать[i:WaasephisFishingPlus/FilletKn
 
 FilletingTableItem: {
 	DisplayName: Разделочный стол
-	Tooltip: Используется для разделки рыбы на её составляющие
+	Tooltip: Позволяет получать полезные ресурсы из рыб
 }
 
 FilletKnife: {
-	DisplayName: Филейный нож
-	Tooltip: Разрезает рыбу на составляющие
+	DisplayName: Разделочный нож
+	Tooltip: Используется для разделки рыбы
 }
 
 GalacticFilletKnife: {
-	DisplayName: Галактический филейный нож
+	DisplayName: Галактический разделочный нож
 	Tooltip:
 		'''
-		Разрезает рыбу на составляющие
-		Справляется с любой рыбой и даёт дополнительные составляющие
+		{$FilletKnife.Tooltip}
+		Справляется с любой рыбой
+		Увеличивает получаемое количество ресурсов
 		'''
 }
 
 RefinedFilletKnife: {
-	DisplayName: Обработанный филейный нож
+	DisplayName: Обработанный разделочный нож
 	Tooltip:
 		'''
-		Разрезает рыбу на составляющие
+		{$FilletKnife.Tooltip}
 		Справляется с большинством рыб
 		'''
 }
 
 OvergrownCrate: {
 	DisplayName: Заросший ящик
-	Tooltip: Нажмите ПКМ, чтобы открыть
+	Tooltip: "{$CommonItemTooltip.RightClickToOpen}"
 }
 
 CrystalCatcher: {
-	DisplayName: Кристальный рыболов
-	Tooltip: Запускает сразу 3 поплавка
+	DisplayName: Кристальный ловец
+	Tooltip: Забрасывает сразу 3 поплавка
 }
 
 CoralHeart: {
-	DisplayName: Кораловое сердце
+	DisplayName: Коралловое сердце
 	Tooltip:
 		'''
-		Увеличивает эффекты всех рыбацких баффов и навык рыбной ловли
-		«Рыбалка ещё никогда не была такой простой»
+		Даёт все рыбацкие баффы и увеличивает навык рыбной ловли
+		«Раскрывает рыболовный потенциал владельца»
 		'''
 }
 
 HandofCod: {
 	DisplayName: Длань Тресковья
-	Tooltip: "«И это всё, что ты можешь?»"
+	Tooltip: «И это всё, что ты можешь?» //нет
 }
 
 Prismaline: {
-	DisplayName: Блеска
+	DisplayName: Блеска //нет
 	Tooltip:
 		'''
-		Запускает сразу 5 поплавков
-		«Лишь истинный рыбак достоен использовать её»
+		Забрасывает сразу 5 поплавков
+		«Лишь достойный рыбак сможет совпадать с этой удочкой»
 		'''
 }
 
 Mecherel: {
-	Tooltip: "«Водится везде»"
-	DisplayName: Скулприя
+	Tooltip: «Водится везде»
+	DisplayName: Мехрель
 }
 
 Garnite: {
-	Tooltip: "«Водится в гранитных пещерах»"
+	Tooltip: «Водится в гранитных пещерах»
 	DisplayName: Гарнит
 }
 
 RegalScepter: {
-	DisplayName: Воля монарха 
+	DisplayName: Королевский скипетр
 	Tooltip:
 		'''
-		Запускает сразу 4 поплавка
+		Забрасывает сразу 4 поплавка
 		«Удочка, достойная короля»
 		'''
 }
@@ -148,25 +149,25 @@ TrawlerVest: {
 }
 
 Ebonthodian: {
-	Tooltip: "«Водится в искажении»"
+	Tooltip: «Водится в искажении»
 	DisplayName: Эбонтод
 }
 
 Heartang: {
 	DisplayName: Кардиохирург
-	Tooltip: "«Водится в подземелье»"
+	Tooltip: «Водится в подземелье»
 }
 
 BonePole: {
 	DisplayName: Костяная удочка
-	Tooltip: Запускает сразу 2 поплавка
+	Tooltip: Забрасывает сразу 2 поплавка
 }
 
 ChlorophyteFilletKnife: {
 	DisplayName: Хлорофитовый филейный нож
 	Tooltip:
 		'''
-		Разрезает рыбу на составляющие
+		{$FilletKnife.Tooltip}
 		Справляется с большинством рыб и даёт дополнительные составляющие
 		'''
 }
@@ -175,7 +176,7 @@ MoltenFilletKnife: {
 	DisplayName: Пылающий филейный нож
 	Tooltip:
 		'''
-		Разрезает рыбу на составляющие
+		{$FilletKnife.Tooltip}
 		При разделке даёт дополнительные составляющие
 		'''
 }
@@ -184,38 +185,38 @@ InterstellarCaster: {
 	DisplayName: Космический ловец
 	Tooltip:
 		'''
-		Запускает сразу 2 поплавка
+		Забрасывает сразу 2 поплавка
 		Может добывать руду в определённых биомах
 		'''
 }
 
 SporeSnapper: {
-	Tooltip: "«Водится в подземных джунглях»"
+	Tooltip: «Водится в подземных джунглях»
 	DisplayName: Споровый луциан
 }
 
 Gobee: {
-	Tooltip: "«Водится в меду»"
+	Tooltip: «Водится в меду»
 	DisplayName: Бычок-медовик
 }
 
 Asterovy: {
-	Tooltip: "«Водится возле метеорита»"
+	Tooltip: «Водится возле метеорита»
 	DisplayName: Рыба-метеор
 }
 
 Stardustfish: {
-	Tooltip: "«Водится в космосе после прохождения лунных событий»"
+	Tooltip: «Водится в космосе после прохождения лунных событий»
 	DisplayName: Рыба звёздной пыли
 }
 
 Solamola: {
-	Tooltip: "«Водится в космосе после прохождения лунных событий»"
+	Tooltip: «Водится в космосе после прохождения лунных событий»
 	DisplayName: Солнечная рыба-луна
 }
 
 Nebulagazer: {
-	Tooltip: "«Водится в космосе после прохождения лунных событий»"
+	Tooltip: «Водится в космосе после прохождения лунных событий»
 	DisplayName: Туманный звездочёт
 }
 
@@ -223,14 +224,14 @@ LihzahrdFilletKnife: {
 	DisplayName: Филейный нож ящеров
 	Tooltip:
 		'''
-		Разрезает рыбу на составляющие
+		{$FilletKnife.Tooltip}
 		Справляется с любой рыбой
 		'''
 }
 
 Vortexeye: {
 	DisplayName: Глаз вихря
-	Tooltip: "«Водится в космосе после прохождения лунных событий»"
+	Tooltip: «Водится в космосе после прохождения лунных событий»
 }
 
 SeaCarrot: {
@@ -239,17 +240,17 @@ SeaCarrot: {
 }
 
 SantaRay: {
-	Tooltip: "«Водится в тундре»"
+	Tooltip: «Водится в тундре»
 	DisplayName: Скат-мороз
 }
 
 AetherianAngler: {
-	Tooltip: "«Водится в эфире»"
+	Tooltip: «Водится в эфире»
 	DisplayName: Эфирный удильщик
 }
 
 Ectolione: {
-	Tooltip: "«Водится на кладбище»"
+	Tooltip: «Водится на кладбище»
 	DisplayName: Морской эктолев
 }
 
@@ -275,12 +276,12 @@ PreparedUrchin: {
 
 HellstoneSnail: {
 	DisplayName: Адокаменная улитка
-	Tooltip: "«Водится в преисподней»"
+	Tooltip: «Водится в преисподней»
 }
 
 Marbeel: {
 	DisplayName: Мраморный угорь
-	Tooltip: "«Водится в мраморных пещерах»"
+	Tooltip: «Водится в мраморных пещерах»
 }
 
 LavaSharkBanner: {
@@ -358,12 +359,12 @@ StablizingPotion: {
 }
 
 Woodskip: {
-	Tooltip: "«Водится в лесу»"
+	Tooltip: «Водится в лесу»
 	DisplayName: Древесный тунец
 }
 
 AncientSquid: {
-	Tooltip: "«Водится в пустыне во время песчаной бури»"
+	Tooltip: «Водится в пустыне во время песчаной бури»
 	DisplayName: Древний кальмар
 }
 
@@ -396,7 +397,7 @@ LifeBobber: {
 
 Squid: {
 	DisplayName: Кальмар
-	Tooltip: "«Водится в океане»"
+	Tooltip: «Водится в океане»
 }
 
 Calamari: {
@@ -425,7 +426,7 @@ GoldfishMirror: {
 
 GoldfishingRod: {
 	DisplayName: Золотая рыба-ловная снасть
-	Tooltip: Запускает сразу 2 поплавка
+	Tooltip: Забрасывает сразу 2 поплавка
 }
 
 BudGold: {
@@ -466,7 +467,7 @@ Oarfish: {
 
 SunRay: {
 	DisplayName: Солнечный скат
-	Tooltip: "«Водится в космосе днём»"
+	Tooltip: «Водится в космосе днём»
 }
 
 TrashHook: {
@@ -533,7 +534,7 @@ FishFlakes: {
 
 EtherianSeadragon: {
 	DisplayName: Эфирный морской дракон
-	Tooltip: "«Ловится во время прибытия армии Древних, после победы над Големом»"
+	Tooltip: «Ловится во время прибытия армии Древних, после победы над Големом»
 }
 
 FlaskofBetsy: {
@@ -772,7 +773,7 @@ ClamHelmet: {
 
 GlassAnomalocaris: {
 	DisplayName: Стеклянный аномалокарис
-	Tooltip: "«Водится в лаве в пустыне»"
+	Tooltip: «Водится в лаве в пустыне»
 }
 
 GlassCandelabrolacarisItem: {
@@ -795,7 +796,7 @@ CryptCoffinItem: {
 }
 
 BaxterByThePondItem: {
-	Tooltip: "«Waasephi»"
+	Tooltip: «Waasephi»
 	DisplayName: Картина «Бакстер у пруда»
 }
 
@@ -810,12 +811,12 @@ AnglersLostPocketWatch: {
 
 FrigidLoach: {
 	DisplayName: Морозный вьюн
-	Tooltip: "«Ловится во время метели в хардмоде»"
+	Tooltip: «Ловится во время метели в хардмоде»
 }
 
 GrassyGrouper: {
 	DisplayName: Заросший окунь
-	Tooltip: "«Ловится в ветреный день»"
+	Tooltip: «Ловится в ветреный день»
 }
 
 PotSnailUGItem: {
